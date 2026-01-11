@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VPN Kodu Kopyala</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            margin-top: 50px;
+        }
+        #vpnCode {
+            font-size: 24px;
+            margin-bottom: 20px;
+        }
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="vpnCode">VPN Kodu:ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTptcFJueS1rYWVSbm5NbUd2Ti05S2V3@5.180.182.77:2#🇸🇪Sweden </div>
+    <button onclick="copyToClipboard()">Kopyala</button>
+
+    <script>
+        function copyToClipboard() {
+            const vpnCode = document.getElementById("vpnCode").innerText;
+            navigator.clipboard.writeText(vpnCode).then(() => {
+                alert("VPN Kodu panoya kopyalandı!");
+            });
+        }
+    </script>
+</body>
+</html>
